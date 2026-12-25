@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T10:35:50.315Z",
+ "generatedAt": "2026-12-25T10:44:58.294Z",
  "home": {
   "name": "Hasparren",
   "lat": 43.3843,
@@ -10,8 +10,8 @@
   "url": "https://www.en-pays-basque.fr"
  },
  "sources": {
-  "reference": 42,
-  "kulturklik": 1186,
+  "reference": 41,
+  "kulturklik": 1185,
   "kulturklikError": null
  },
  "liveMonths": [
@@ -336,29 +336,6 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:San_tomas_azoka_konstituzio_plaza_donostia_1916_01.jpg",
     "title": "File:San tomas azoka konstituzio plaza donostia 1916 01.jpg"
-   },
-   "webcam": null
-  },
-  {
-   "id": "olentzero",
-   "name": "Défilés d'Olentzero",
-   "city": "Donostia – Saint-Sébastien",
-   "lat": 43.3183,
-   "lon": -1.9812,
-   "note": 3,
-   "url": "https://sansebastianturismoa.eus",
-   "description": "Le soir du 24 décembre, le charbonnier Olentzero descend de la montagne et parcourt les rues en chansons dans tout le Pays basque.",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "confirmed": true,
-   "source": "reference",
-   "image": {
-    "src": "images/agenda/olentzero-1.jpg",
-    "author": "Wikimaribarre",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Olentzero_eta_Mari_Domingi_Otamotzenan.jpg",
-    "title": "File:Olentzero eta Mari Domingi Otamotzenan.jpg"
    },
    "webcam": null
   },
