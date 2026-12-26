@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T10:44:58.294Z",
+ "generatedAt": "2026-12-26T10:13:55.620Z",
  "home": {
   "name": "Hasparren",
   "lat": 43.3843,
@@ -11,7 +11,7 @@
  },
  "sources": {
   "reference": 41,
-  "kulturklik": 1185,
+  "kulturklik": 1180,
   "kulturklikError": null
  },
  "liveMonths": [
