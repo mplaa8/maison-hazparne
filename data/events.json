@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T10:54:43.272Z",
+ "generatedAt": "2026-12-31T11:12:04.457Z",
  "home": {
   "name": "Hasparren",
   "lat": 43.3843,
@@ -11,8 +11,8 @@
  },
  "sources": {
   "reference": 41,
-  "kulturklik": 0,
-  "kulturklikError": "Échec : https://api.euskadi.eus/culture/events/v1.0/events/byMonth/2026/12/byMunicipality/20/82?_elements=100&_page=1"
+  "kulturklik": 1166,
+  "kulturklikError": null
  },
  "liveMonths": [
   "2026-12",
